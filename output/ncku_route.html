@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_94b10e16f1b7b957fafb94451538a3b0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_94b10e16f1b7b957fafb94451538a3b0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_94b10e16f1b7b957fafb94451538a3b0 = L.map(
+                "map_94b10e16f1b7b957fafb94451538a3b0",
+                {
+                    center: [22.999234560975623, 120.21864956097559],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 17,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ccd84ec5a2753c796f42b105d6374400 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ccd84ec5a2753c796f42b105d6374400.addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+            var poly_line_880e9ee5f90c4f2616021575c9d55fea = L.polyline(
+                [[23.000491, 120.219219], [23.000402, 120.219209], [23.000312, 120.2192], [23.000223, 120.21919], [23.000133, 120.219181], [23.000044, 120.219171], [22.999954, 120.219162], [22.999865, 120.219152], [22.999775, 120.219143], [22.999686, 120.219133], [22.999596, 120.219124], [22.999507, 120.219114], [22.999417, 120.219105], [22.999378, 120.219101], [22.99938, 120.219003], [22.999382, 120.218905], [22.999385, 120.218808], [22.999387, 120.21871], [22.999389, 120.218612], [22.999391, 120.218515], [22.999392, 120.218509], [22.999348, 120.218505], [22.999259, 120.218497], [22.999169, 120.218488], [22.99908, 120.21848], [22.99899, 120.218471], [22.9989, 120.218463], [22.998811, 120.218454], [22.998721, 120.218445], [22.998632, 120.218437], [22.998542, 120.218428], [22.998452, 120.21842], [22.998455, 120.218356], [22.998458, 120.218264], [22.99846, 120.218167], [22.998462, 120.218069], [22.998464, 120.217971], [22.998465, 120.217953], [22.998469, 120.217928], [22.998487, 120.217833], [22.998504, 120.217737]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+            var marker_74b8f05a0e6984433c6b6e7f4b748b33 = L.marker(
+                [23.000491, 120.219219],
+                {
+}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+            var icon_b20c9b4f8a1103a027d95f5e34caa111 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bd9328d14198ace5d3c95f2cdf3cfeaf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_10e6593e0ac09220e65ec1c5af91c396 = $(`<div id="html_10e6593e0ac09220e65ec1c5af91c396" style="width: 100.0%; height: 100.0%;">Start: College of Science Building</div>`)[0];
+                popup_bd9328d14198ace5d3c95f2cdf3cfeaf.setContent(html_10e6593e0ac09220e65ec1c5af91c396);
+            
+        
+
+        marker_74b8f05a0e6984433c6b6e7f4b748b33.bindPopup(popup_bd9328d14198ace5d3c95f2cdf3cfeaf)
+        ;
+
+        
+    
+    
+                marker_74b8f05a0e6984433c6b6e7f4b748b33.setIcon(icon_b20c9b4f8a1103a027d95f5e34caa111);
+            
+    
+            var marker_d4bc273f1447cc0e6199e7b7630eede6 = L.marker(
+                [22.998504, 120.217737],
+                {
+}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+            var icon_8538454a0ea1fe6eb8068e863e812f30 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "stop",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c6de5c53ef71a1b80575c9d1afe75039 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1dba5afd42f0145800220f5d55f14516 = $(`<div id="html_1dba5afd42f0145800220f5d55f14516" style="width: 100.0%; height: 100.0%;">End: College of Management Building</div>`)[0];
+                popup_c6de5c53ef71a1b80575c9d1afe75039.setContent(html_1dba5afd42f0145800220f5d55f14516);
+            
+        
+
+        marker_d4bc273f1447cc0e6199e7b7630eede6.bindPopup(popup_c6de5c53ef71a1b80575c9d1afe75039)
+        ;
+
+        
+    
+    
+                marker_d4bc273f1447cc0e6199e7b7630eede6.setIcon(icon_8538454a0ea1fe6eb8068e863e812f30);
+            
+    
+            var circle_marker_91b97ee6f1d96bfbd32111432f9551a2 = L.circleMarker(
+                [22.99726, 120.2206],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_1e057abc217e8843beb52ac2cfed9871 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a93459adaad90f219b052d7084ed94bc = $(`<div id="html_a93459adaad90f219b052d7084ed94bc" style="width: 100.0%; height: 100.0%;">CSIE Building</div>`)[0];
+                popup_1e057abc217e8843beb52ac2cfed9871.setContent(html_a93459adaad90f219b052d7084ed94bc);
+            
+        
+
+        circle_marker_91b97ee6f1d96bfbd32111432f9551a2.bindPopup(popup_1e057abc217e8843beb52ac2cfed9871)
+        ;
+
+        
+    
+    
+            var circle_marker_734675cf668a422a102a8801a66aab64 = L.circleMarker(
+                [22.99695, 120.22276],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_c6402ea0cc428f7a16af349846942ed6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4888e8ccd7d11f4fe96fbf5720e24774 = $(`<div id="html_4888e8ccd7d11f4fe96fbf5720e24774" style="width: 100.0%; height: 100.0%;">EE Building</div>`)[0];
+                popup_c6402ea0cc428f7a16af349846942ed6.setContent(html_4888e8ccd7d11f4fe96fbf5720e24774);
+            
+        
+
+        circle_marker_734675cf668a422a102a8801a66aab64.bindPopup(popup_c6402ea0cc428f7a16af349846942ed6)
+        ;
+
+        
+    
+    
+            var circle_marker_1057cc4d577c7c5ecc4fb6fc9b3cbe34 = L.circleMarker(
+                [22.99621, 120.22341],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_5cc8573392c2a7c940de830783fc681c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9eeda07843f159d9d9febfaa80867d2b = $(`<div id="html_9eeda07843f159d9d9febfaa80867d2b" style="width: 100.0%; height: 100.0%;">College of Engineering Building</div>`)[0];
+                popup_5cc8573392c2a7c940de830783fc681c.setContent(html_9eeda07843f159d9d9febfaa80867d2b);
+            
+        
+
+        circle_marker_1057cc4d577c7c5ecc4fb6fc9b3cbe34.bindPopup(popup_5cc8573392c2a7c940de830783fc681c)
+        ;
+
+        
+    
+    
+            var circle_marker_325e9026653f09f514d99af33572f554 = L.circleMarker(
+                [23.00051, 120.21941],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_04550494ab3edd826c69b836de974700 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c8734b525879ade731181ad69447fa7 = $(`<div id="html_0c8734b525879ade731181ad69447fa7" style="width: 100.0%; height: 100.0%;">College of Science Building</div>`)[0];
+                popup_04550494ab3edd826c69b836de974700.setContent(html_0c8734b525879ade731181ad69447fa7);
+            
+        
+
+        circle_marker_325e9026653f09f514d99af33572f554.bindPopup(popup_04550494ab3edd826c69b836de974700)
+        ;
+
+        
+    
+    
+            var circle_marker_f6d5d990000ff3713a183a96a37effea = L.circleMarker(
+                [22.99821, 120.21768],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_cb236c7d079a910ed184bc6f07d2b8dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a586b4c2eee8eb4181609b3dc7ba8fb9 = $(`<div id="html_a586b4c2eee8eb4181609b3dc7ba8fb9" style="width: 100.0%; height: 100.0%;">College of Management Building</div>`)[0];
+                popup_cb236c7d079a910ed184bc6f07d2b8dd.setContent(html_a586b4c2eee8eb4181609b3dc7ba8fb9);
+            
+        
+
+        circle_marker_f6d5d990000ff3713a183a96a37effea.bindPopup(popup_cb236c7d079a910ed184bc6f07d2b8dd)
+        ;
+
+        
+    
+    
+            var circle_marker_0d958e97926689f068ff945530413e54 = L.circleMarker(
+                [22.99688, 120.21986],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_26f35bbb52720111ee5c7b6d02843661 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31bd329fd1aea0a3684a6aeb5137b208 = $(`<div id="html_31bd329fd1aea0a3684a6aeb5137b208" style="width: 100.0%; height: 100.0%;">NCKU Museum</div>`)[0];
+                popup_26f35bbb52720111ee5c7b6d02843661.setContent(html_31bd329fd1aea0a3684a6aeb5137b208);
+            
+        
+
+        circle_marker_0d958e97926689f068ff945530413e54.bindPopup(popup_26f35bbb52720111ee5c7b6d02843661)
+        ;
+
+        
+    
+    
+            var circle_marker_33beb5a06e5de8780131f50b62fdfa9a = L.circleMarker(
+                [22.99898, 120.21733],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_f3b1e9249ebb14d3e4c62b8c23f2e077 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ca4053e7dcaa849b2e2a213aa75dc14 = $(`<div id="html_3ca4053e7dcaa849b2e2a213aa75dc14" style="width: 100.0%; height: 100.0%;">Yun Ping Administrative Building</div>`)[0];
+                popup_f3b1e9249ebb14d3e4c62b8c23f2e077.setContent(html_3ca4053e7dcaa849b2e2a213aa75dc14);
+            
+        
+
+        circle_marker_33beb5a06e5de8780131f50b62fdfa9a.bindPopup(popup_f3b1e9249ebb14d3e4c62b8c23f2e077)
+        ;
+
+        
+    
+    
+            var circle_marker_bde2102cf59da6543e727cdd6d84b410 = L.circleMarker(
+                [23.00023, 120.21727],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_c4ffe248fd5133ef2d67e68d0b5c7f3d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f9a4f869283edb5ba4622d8a8ef878b1 = $(`<div id="html_f9a4f869283edb5ba4622d8a8ef878b1" style="width: 100.0%; height: 100.0%;">Cheng Kung Lake</div>`)[0];
+                popup_c4ffe248fd5133ef2d67e68d0b5c7f3d.setContent(html_f9a4f869283edb5ba4622d8a8ef878b1);
+            
+        
+
+        circle_marker_bde2102cf59da6543e727cdd6d84b410.bindPopup(popup_c4ffe248fd5133ef2d67e68d0b5c7f3d)
+        ;
+
+        
+    
+    
+            var circle_marker_e881beead0df0d7a4f2fee09f526914f = L.circleMarker(
+                [22.99788, 120.21492],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_76ac74e025c6b33765b0d422cc02883a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25290c76b380bb2e68e3c7210e62742f = $(`<div id="html_25290c76b380bb2e68e3c7210e62742f" style="width: 100.0%; height: 100.0%;">Kuangfu Sport Field</div>`)[0];
+                popup_76ac74e025c6b33765b0d422cc02883a.setContent(html_25290c76b380bb2e68e3c7210e62742f);
+            
+        
+
+        circle_marker_e881beead0df0d7a4f2fee09f526914f.bindPopup(popup_76ac74e025c6b33765b0d422cc02883a)
+        ;
+
+        
+    
+    
+            var circle_marker_4b4e28c777e87c864319ee47ba3cd141 = L.circleMarker(
+                [23.00028, 120.22066],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_7716f211ae1d9df717ace6df892b03a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ead28a253895a0e47cd751096984cd01 = $(`<div id="html_ead28a253895a0e47cd751096984cd01" style="width: 100.0%; height: 100.0%;">Central Library</div>`)[0];
+                popup_7716f211ae1d9df717ace6df892b03a9.setContent(html_ead28a253895a0e47cd751096984cd01);
+            
+        
+
+        circle_marker_4b4e28c777e87c864319ee47ba3cd141.bindPopup(popup_7716f211ae1d9df717ace6df892b03a9)
+        ;
+
+        
+    
+    
+            var circle_marker_0a730b19cf2628fc051d37b62dc0cb1e = L.circleMarker(
+                [22.9982, 120.21612],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_231e6082a321ad76590125fa5ba281fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_723cd21d94153efec13a185163193e49 = $(`<div id="html_723cd21d94153efec13a185163193e49" style="width: 100.0%; height: 100.0%;">Student Activity Center Building 1</div>`)[0];
+                popup_231e6082a321ad76590125fa5ba281fb.setContent(html_723cd21d94153efec13a185163193e49);
+            
+        
+
+        circle_marker_0a730b19cf2628fc051d37b62dc0cb1e.bindPopup(popup_231e6082a321ad76590125fa5ba281fb)
+        ;
+
+        
+    
+    
+            var circle_marker_bb37c8ee0ccd9f1ad568aebefbb8637e = L.circleMarker(
+                [22.994674, 120.21971],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_0207e39ac4851052468486623d41bdca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e2e3d11bd6363af7ce49bbfce920d3d6 = $(`<div id="html_e2e3d11bd6363af7ce49bbfce920d3d6" style="width: 100.0%; height: 100.0%;">Student Activity Center Building 2</div>`)[0];
+                popup_0207e39ac4851052468486623d41bdca.setContent(html_e2e3d11bd6363af7ce49bbfce920d3d6);
+            
+        
+
+        circle_marker_bb37c8ee0ccd9f1ad568aebefbb8637e.bindPopup(popup_0207e39ac4851052468486623d41bdca)
+        ;
+
+        
+    
+    
+            var circle_marker_dc08d9f086fe1189fb7f7b9b55e41dc6 = L.circleMarker(
+                [22.99002, 120.21467],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_6e7352f77f2943ad9c92d971cb2fbce1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f1c6a3277000eb356999a0abc2e2b5c = $(`<div id="html_0f1c6a3277000eb356999a0abc2e2b5c" style="width: 100.0%; height: 100.0%;">Kuangfu Dorm 1</div>`)[0];
+                popup_6e7352f77f2943ad9c92d971cb2fbce1.setContent(html_0f1c6a3277000eb356999a0abc2e2b5c);
+            
+        
+
+        circle_marker_dc08d9f086fe1189fb7f7b9b55e41dc6.bindPopup(popup_6e7352f77f2943ad9c92d971cb2fbce1)
+        ;
+
+        
+    
+    
+            var circle_marker_5f73a12b1763ee783b2c952cfe57844c = L.circleMarker(
+                [22.99942, 120.21496],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_14540d22d422e6ee6cae81324c3ac7ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2aff9517c282184a4a37a70358eb98b1 = $(`<div id="html_2aff9517c282184a4a37a70358eb98b1" style="width: 100.0%; height: 100.0%;">Kuangfu Dorm 2</div>`)[0];
+                popup_14540d22d422e6ee6cae81324c3ac7ee.setContent(html_2aff9517c282184a4a37a70358eb98b1);
+            
+        
+
+        circle_marker_5f73a12b1763ee783b2c952cfe57844c.bindPopup(popup_14540d22d422e6ee6cae81324c3ac7ee)
+        ;
+
+        
+    
+    
+            var circle_marker_e287d7d8eb8b0544d16255eeba5dd98c = L.circleMarker(
+                [22.9997, 120.21472],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_ee39e495b8560106781d5bde6122ce95 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6dfb7119330fe634a4c19f4dc53da9c = $(`<div id="html_a6dfb7119330fe634a4c19f4dc53da9c" style="width: 100.0%; height: 100.0%;">Kuangfu Dorm 3</div>`)[0];
+                popup_ee39e495b8560106781d5bde6122ce95.setContent(html_a6dfb7119330fe634a4c19f4dc53da9c);
+            
+        
+
+        circle_marker_e287d7d8eb8b0544d16255eeba5dd98c.bindPopup(popup_ee39e495b8560106781d5bde6122ce95)
+        ;
+
+        
+    
+    
+            var circle_marker_e262673f3f50d3f76cc5f15afd445840 = L.circleMarker(
+                [22.9992, 120.2181],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_f6ac344812f1558e5a3ac570b6e9f37f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a958ea685accb08600992b8e5af75858 = $(`<div id="html_a958ea685accb08600992b8e5af75858" style="width: 100.0%; height: 100.0%;">NCKU OIA</div>`)[0];
+                popup_f6ac344812f1558e5a3ac570b6e9f37f.setContent(html_a958ea685accb08600992b8e5af75858);
+            
+        
+
+        circle_marker_e262673f3f50d3f76cc5f15afd445840.bindPopup(popup_f6ac344812f1558e5a3ac570b6e9f37f)
+        ;
+
+        
+    
+    
+            var circle_marker_2c6ff34f9a6150bc6107cd987f9bfe58 = L.circleMarker(
+                [22.99573, 120.21991],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_ca51bcadd0d9187a0bb6e1991a8b06d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a6d9bc240440028dfd40d5da355bbf7 = $(`<div id="html_8a6d9bc240440028dfd40d5da355bbf7" style="width: 100.0%; height: 100.0%;">Future Venue</div>`)[0];
+                popup_ca51bcadd0d9187a0bb6e1991a8b06d4.setContent(html_8a6d9bc240440028dfd40d5da355bbf7);
+            
+        
+
+        circle_marker_2c6ff34f9a6150bc6107cd987f9bfe58.bindPopup(popup_ca51bcadd0d9187a0bb6e1991a8b06d4)
+        ;
+
+        
+    
+    
+            var circle_marker_bf629d8f046089a55e3aeaf3b9cb2fab = L.circleMarker(
+                [22.9973, 120.224],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_441b389dff17a048f058bf584d60ea0b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2241443169710d875573d46163b12c16 = $(`<div id="html_2241443169710d875573d46163b12c16" style="width: 100.0%; height: 100.0%;">Mechanical Engineering Building </div>`)[0];
+                popup_441b389dff17a048f058bf584d60ea0b.setContent(html_2241443169710d875573d46163b12c16);
+            
+        
+
+        circle_marker_bf629d8f046089a55e3aeaf3b9cb2fab.bindPopup(popup_441b389dff17a048f058bf584d60ea0b)
+        ;
+
+        
+    
+    
+            var circle_marker_83bb2829405a98657956671f3f437163 = L.circleMarker(
+                [22.99568, 120.22381],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_902cc87d3522fbb65b39ebeb60d22af2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_309b25cfaf0a2d82bd6c459a49d92079 = $(`<div id="html_309b25cfaf0a2d82bd6c459a49d92079" style="width: 100.0%; height: 100.0%;">Aeronautics and Astronautics Building</div>`)[0];
+                popup_902cc87d3522fbb65b39ebeb60d22af2.setContent(html_309b25cfaf0a2d82bd6c459a49d92079);
+            
+        
+
+        circle_marker_83bb2829405a98657956671f3f437163.bindPopup(popup_902cc87d3522fbb65b39ebeb60d22af2)
+        ;
+
+        
+    
+    
+            var circle_marker_a5feef2f45c8c51dcea48814afaf1b09 = L.circleMarker(
+                [22.9986, 120.22317],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_4dfad393c8ecba65448a2b53c486c08e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ebbce5c2566da6223a4452992e742fe1 = $(`<div id="html_ebbce5c2566da6223a4452992e742fe1" style="width: 100.0%; height: 100.0%;">Materials Science and Engineering Building</div>`)[0];
+                popup_4dfad393c8ecba65448a2b53c486c08e.setContent(html_ebbce5c2566da6223a4452992e742fe1);
+            
+        
+
+        circle_marker_a5feef2f45c8c51dcea48814afaf1b09.bindPopup(popup_4dfad393c8ecba65448a2b53c486c08e)
+        ;
+
+        
+    
+    
+            var circle_marker_1e289afcc63d3ed1d3c89150826d11fb = L.circleMarker(
+                [22.99643, 120.2233],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_4de64b88481a4293fd0306aed2ce4d0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_448948a75389da913e87aaef7d05e494 = $(`<div id="html_448948a75389da913e87aaef7d05e494" style="width: 100.0%; height: 100.0%;">Systems and Naval Mechatronic Engineering</div>`)[0];
+                popup_4de64b88481a4293fd0306aed2ce4d0e.setContent(html_448948a75389da913e87aaef7d05e494);
+            
+        
+
+        circle_marker_1e289afcc63d3ed1d3c89150826d11fb.bindPopup(popup_4de64b88481a4293fd0306aed2ce4d0e)
+        ;
+
+        
+    
+    
+            var circle_marker_262fe8c5cb0383f3c605f8aa0506c928 = L.circleMarker(
+                [22.99786, 120.0],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_b04a5f66cfab6928d513d05f93771b74 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_423b3da70e72811b290c83f79a6445e5 = $(`<div id="html_423b3da70e72811b290c83f79a6445e5" style="width: 100.0%; height: 100.0%;">Department of Chemical Engineering Building</div>`)[0];
+                popup_b04a5f66cfab6928d513d05f93771b74.setContent(html_423b3da70e72811b290c83f79a6445e5);
+            
+        
+
+        circle_marker_262fe8c5cb0383f3c605f8aa0506c928.bindPopup(popup_b04a5f66cfab6928d513d05f93771b74)
+        ;
+
+        
+    
+    
+            var circle_marker_ec93505fc0c1fa411bdee3006cca21e6 = L.circleMarker(
+                [22.99851, 120.23631],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_fd9361a67a6055c7a7857119fd45c98c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b436072e337295d3d94e1db92b871e82 = $(`<div id="html_b436072e337295d3d94e1db92b871e82" style="width: 100.0%; height: 100.0%;">Academy Hotel</div>`)[0];
+                popup_fd9361a67a6055c7a7857119fd45c98c.setContent(html_b436072e337295d3d94e1db92b871e82);
+            
+        
+
+        circle_marker_ec93505fc0c1fa411bdee3006cca21e6.bindPopup(popup_fd9361a67a6055c7a7857119fd45c98c)
+        ;
+
+        
+    
+    
+            var circle_marker_c66be822bc12b8ce58be55b2e918ea37 = L.circleMarker(
+                [22.99931, 120.2242],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_5b768ea080f7642fcd18becc25f9d846 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_931429289e6ebaee11b85a5efe5b872c = $(`<div id="html_931429289e6ebaee11b85a5efe5b872c" style="width: 100.0%; height: 100.0%;">Tzuchang Sport Field</div>`)[0];
+                popup_5b768ea080f7642fcd18becc25f9d846.setContent(html_931429289e6ebaee11b85a5efe5b872c);
+            
+        
+
+        circle_marker_c66be822bc12b8ce58be55b2e918ea37.bindPopup(popup_5b768ea080f7642fcd18becc25f9d846)
+        ;
+
+        
+    
+    
+            var circle_marker_2b47f063866b56c67aebeffdcd6e170a = L.circleMarker(
+                [22.99731, 120.22328],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_4b5bb43ee014deca2fb5720019612e49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0fb1b2d60605367c564527e688302ef = $(`<div id="html_a0fb1b2d60605367c564527e688302ef" style="width: 100.0%; height: 100.0%;">EECS Building</div>`)[0];
+                popup_4b5bb43ee014deca2fb5720019612e49.setContent(html_a0fb1b2d60605367c564527e688302ef);
+            
+        
+
+        circle_marker_2b47f063866b56c67aebeffdcd6e170a.bindPopup(popup_4b5bb43ee014deca2fb5720019612e49)
+        ;
+
+        
+    
+    
+            var circle_marker_4d96166dba8da7023d2dfd89d21cbd0f = L.circleMarker(
+                [22.99813, 120.22217],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_67756991c63293f2bcce1abfa88e2657 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4cc915db3743667e034218743d6792e = $(`<div id="html_a4cc915db3743667e034218743d6792e" style="width: 100.0%; height: 100.0%;">Sharing Classroom</div>`)[0];
+                popup_67756991c63293f2bcce1abfa88e2657.setContent(html_a4cc915db3743667e034218743d6792e);
+            
+        
+
+        circle_marker_4d96166dba8da7023d2dfd89d21cbd0f.bindPopup(popup_67756991c63293f2bcce1abfa88e2657)
+        ;
+
+        
+    
+    
+            var circle_marker_19af7a37416a9f4e881de8192c173a33 = L.circleMarker(
+                [23.00105, 120.2182],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_5b6b924e37d101dd95fa2d6c312a1bc9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76e6a9cc67c37c75652437fe2d06be9c = $(`<div id="html_76e6a9cc67c37c75652437fe2d06be9c" style="width: 100.0%; height: 100.0%;">DFLL Building</div>`)[0];
+                popup_5b6b924e37d101dd95fa2d6c312a1bc9.setContent(html_76e6a9cc67c37c75652437fe2d06be9c);
+            
+        
+
+        circle_marker_19af7a37416a9f4e881de8192c173a33.bindPopup(popup_5b6b924e37d101dd95fa2d6c312a1bc9)
+        ;
+
+        
+    
+    
+            var circle_marker_4a19d89b1fe14f21936763f2da1e3983 = L.circleMarker(
+                [23.00075, 120.218],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_e7f88b1993f0bd75e9f19c8b98c52ee8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d97dc3bcfe5f13c405235f4088cd3e5 = $(`<div id="html_9d97dc3bcfe5f13c405235f4088cd3e5" style="width: 100.0%; height: 100.0%;">College of Liberal Arts Building</div>`)[0];
+                popup_e7f88b1993f0bd75e9f19c8b98c52ee8.setContent(html_9d97dc3bcfe5f13c405235f4088cd3e5);
+            
+        
+
+        circle_marker_4a19d89b1fe14f21936763f2da1e3983.bindPopup(popup_e7f88b1993f0bd75e9f19c8b98c52ee8)
+        ;
+
+        
+    
+    
+            var circle_marker_06f48bd155d276b2a6d5da8dbcefe524 = L.circleMarker(
+                [23.01625, 1210.21876],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_ce0c4511670ce82d11362a043a0ef5d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_73a270ce4ffef999f97a32d0948fa388 = $(`<div id="html_73a270ce4ffef999f97a32d0948fa388" style="width: 100.0%; height: 100.0%;">College of Social Sciences Building</div>`)[0];
+                popup_ce0c4511670ce82d11362a043a0ef5d0.setContent(html_73a270ce4ffef999f97a32d0948fa388);
+            
+        
+
+        circle_marker_06f48bd155d276b2a6d5da8dbcefe524.bindPopup(popup_ce0c4511670ce82d11362a043a0ef5d0)
+        ;
+
+        
+    
+    
+            var circle_marker_12fe85719ab7fe7913897d155697959f = L.circleMarker(
+                [23.00448, 120.23405],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_1f74ca7d2b89cc5c0dbb0f2e8817c9af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac135273d7e8ecf9f2a9a387019a956a = $(`<div id="html_ac135273d7e8ecf9f2a9a387019a956a" style="width: 100.0%; height: 100.0%;">Art Center</div>`)[0];
+                popup_1f74ca7d2b89cc5c0dbb0f2e8817c9af.setContent(html_ac135273d7e8ecf9f2a9a387019a956a);
+            
+        
+
+        circle_marker_12fe85719ab7fe7913897d155697959f.bindPopup(popup_1f74ca7d2b89cc5c0dbb0f2e8817c9af)
+        ;
+
+        
+    
+    
+            var circle_marker_8229a62b6ac415bb6b1750a98fb0d5aa = L.circleMarker(
+                [22.67272, 120.29685],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_7a0451d7c276bd3104afcdf907e67b75 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c75f3fe239d4ef2bfaac13b7acd7f8e = $(`<div id="html_0c75f3fe239d4ef2bfaac13b7acd7f8e" style="width: 100.0%; height: 100.0%;">Shengli Ballpark</div>`)[0];
+                popup_7a0451d7c276bd3104afcdf907e67b75.setContent(html_0c75f3fe239d4ef2bfaac13b7acd7f8e);
+            
+        
+
+        circle_marker_8229a62b6ac415bb6b1750a98fb0d5aa.bindPopup(popup_7a0451d7c276bd3104afcdf907e67b75)
+        ;
+
+        
+    
+    
+            var circle_marker_29d6a1338466832949625c9c41ce5b1f = L.circleMarker(
+                [23.0004, 120.21524],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_964cad3cf46ccb0ae2b3c21b9e2c0700 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b601b7ccba71dc1b2b478fd2ee58215 = $(`<div id="html_0b601b7ccba71dc1b2b478fd2ee58215" style="width: 100.0%; height: 100.0%;">Planning and Design Building</div>`)[0];
+                popup_964cad3cf46ccb0ae2b3c21b9e2c0700.setContent(html_0b601b7ccba71dc1b2b478fd2ee58215);
+            
+        
+
+        circle_marker_29d6a1338466832949625c9c41ce5b1f.bindPopup(popup_964cad3cf46ccb0ae2b3c21b9e2c0700)
+        ;
+
+        
+    
+    
+            var circle_marker_40c4ebdb91257de162d48aac73409fda = L.circleMarker(
+                [23.00098, 120.21515],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_41c7b298896cb6c9f7e2503253e9a31e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c05186c8ada033a2a6c695d6e3d02b42 = $(`<div id="html_c05186c8ada033a2a6c695d6e3d02b42" style="width: 100.0%; height: 100.0%;">Architecture Building</div>`)[0];
+                popup_41c7b298896cb6c9f7e2503253e9a31e.setContent(html_c05186c8ada033a2a6c695d6e3d02b42);
+            
+        
+
+        circle_marker_40c4ebdb91257de162d48aac73409fda.bindPopup(popup_41c7b298896cb6c9f7e2503253e9a31e)
+        ;
+
+        
+    
+    
+            var circle_marker_064c8e76578a92db03037ba93c664471 = L.circleMarker(
+                [22.99984, 120.21645],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_aca1692bc0cc19fe6c495128c020f8ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80158fbd6a7256c83034ce1d1947f7e0 = $(`<div id="html_80158fbd6a7256c83034ce1d1947f7e0" style="width: 100.0%; height: 100.0%;">Industrial Design Building</div>`)[0];
+                popup_aca1692bc0cc19fe6c495128c020f8ce.setContent(html_80158fbd6a7256c83034ce1d1947f7e0);
+            
+        
+
+        circle_marker_064c8e76578a92db03037ba93c664471.bindPopup(popup_aca1692bc0cc19fe6c495128c020f8ce)
+        ;
+
+        
+    
+    
+            var circle_marker_a367270777052bff869b22ec101cdce4 = L.circleMarker(
+                [23.00118, 120.21668],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_eeab2e67e89daa5fc0a47c98ab1171b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9d7a3457d86f6ab434d81d5640ec246 = $(`<div id="html_d9d7a3457d86f6ab434d81d5640ec246" style="width: 100.0%; height: 100.0%;">Urban Planning Building</div>`)[0];
+                popup_eeab2e67e89daa5fc0a47c98ab1171b6.setContent(html_d9d7a3457d86f6ab434d81d5640ec246);
+            
+        
+
+        circle_marker_a367270777052bff869b22ec101cdce4.bindPopup(popup_eeab2e67e89daa5fc0a47c98ab1171b6)
+        ;
+
+        
+    
+    
+            var circle_marker_ad046440b9059a0c48cb136ff539f01f = L.circleMarker(
+                [22.9899, 120.2189],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_7a86ba98ae406d2b7e79218fbcdd0ecf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_477627e4b2b095784d49f6100bb9d103 = $(`<div id="html_477627e4b2b095784d49f6100bb9d103" style="width: 100.0%; height: 100.0%;">Department of Medicine Building</div>`)[0];
+                popup_7a86ba98ae406d2b7e79218fbcdd0ecf.setContent(html_477627e4b2b095784d49f6100bb9d103);
+            
+        
+
+        circle_marker_ad046440b9059a0c48cb136ff539f01f.bindPopup(popup_7a86ba98ae406d2b7e79218fbcdd0ecf)
+        ;
+
+        
+    
+    
+            var circle_marker_2ebdf68f779ee026ca72abe3c906b674 = L.circleMarker(
+                [23.00262, 120.21981],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_41c440b81a24baab31a6f079a7bac562 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_64411e364e7a66b9649bdc056e905e41 = $(`<div id="html_64411e364e7a66b9649bdc056e905e41" style="width: 100.0%; height: 100.0%;">NCKUH Building</div>`)[0];
+                popup_41c440b81a24baab31a6f079a7bac562.setContent(html_64411e364e7a66b9649bdc056e905e41);
+            
+        
+
+        circle_marker_2ebdf68f779ee026ca72abe3c906b674.bindPopup(popup_41c440b81a24baab31a6f079a7bac562)
+        ;
+
+        
+    
+    
+            var circle_marker_6ef70cbd1e6733243ac05bbf30eb7897 = L.circleMarker(
+                [23.00167, 120.21773],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_dddd91d43b9c437b3f9719b5cdf4e55c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_98e9448ece455e0e3ee4e049b8f770c5 = $(`<div id="html_98e9448ece455e0e3ee4e049b8f770c5" style="width: 100.0%; height: 100.0%;">NCKUH outpatient Building</div>`)[0];
+                popup_dddd91d43b9c437b3f9719b5cdf4e55c.setContent(html_98e9448ece455e0e3ee4e049b8f770c5);
+            
+        
+
+        circle_marker_6ef70cbd1e6733243ac05bbf30eb7897.bindPopup(popup_dddd91d43b9c437b3f9719b5cdf4e55c)
+        ;
+
+        
+    
+    
+            var circle_marker_57ba79a9ce1308cc2a87c8fa850271c7 = L.circleMarker(
+                [22.99855, 120.2172],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_94b10e16f1b7b957fafb94451538a3b0);
+        
+    
+        var popup_bf4c8200490a6d1d82554a2fd58bd624 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a21cffb4a344a0ceacf2cc71fd42b95e = $(`<div id="html_a21cffb4a344a0ceacf2cc71fd42b95e" style="width: 100.0%; height: 100.0%;">Tainan Train Station</div>`)[0];
+                popup_bf4c8200490a6d1d82554a2fd58bd624.setContent(html_a21cffb4a344a0ceacf2cc71fd42b95e);
+            
+        
+
+        circle_marker_57ba79a9ce1308cc2a87c8fa850271c7.bindPopup(popup_bf4c8200490a6d1d82554a2fd58bd624)
+        ;
+
+        
+    
+</script>
+</html>
